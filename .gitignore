@@ -1,0 +1,53 @@
+# ── Secrets ──────────────────────────────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+**/.env
+**/.env.local
+deploy/.env.deploy
+app/deploy/.env.deploy
+# Keep the example templates
+!.env.example
+!**/.env.example
+!**/.env.local.example
+!**/.env.deploy.example
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+build/
+dist/
+
+# ── Jupyter ──────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Node / Next.js ───────────────────────────────────────────────────────────
+node_modules/
+.pnpm-store/
+.next/
+out/
+.vercel/
+
+# ── Local databases ──────────────────────────────────────────────────────────
+*.sqlite
+*.sqlite3
+agreed.db
+backend/data/
+
+# ── Weave / W&B local ────────────────────────────────────────────────────────
+wandb/
+.weave/
+
+# ── Tooling / OS ─────────────────────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+*.log
+.claude/
+.vscode/*
+!.vscode/mcp.json
